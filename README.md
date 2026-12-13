@@ -16,9 +16,7 @@
 - **防炸耳保护**：自动压低近点枪声、闪光弹与手雷爆音，长时间激战不伤听力。
 - **直选输出耳机 · 安全零延迟**：纯本地音频输出层处理，不读取、不修改任何游戏进程或内存数据。
 
-### 下载（Windows 10 / 11 64-bit）
-- **中国大陆高速线路（蓝奏云）**：https://www.ilanzou.com/s/g2QyoSCeG
-- **国际 / GitHub Releases**：https://github.com/Qiunibieliwo/huselo/releases/download/v1.0/Huselo-Setup-v1.0.exe
+
 
 ### 官方社群
 - **Telegram 中文交流群**：https://t.me/HuseloOfficial
@@ -35,9 +33,6 @@
 - **Ear-Blast Protection**: Dynamically suppresses close-range gunshots and grenade blasts to prevent ear fatigue.
 - **Direct Headset Output & Anti-Cheat Safe**: 100% local system audio processing — never reads or injects into game memory.
 
-### Download (Windows 10 / 11 64-bit)
-- **Global CDN (GitHub Releases)**: https://github.com/Qiunibieliwo/huselo/releases/download/v1.0/Huselo-Setup-v1.0.exe
-- **China Mainland Mirror**: https://www.ilanzou.com/s/g2QyoSCeG
 
 ### Official Community
 - **Telegram Global Group**: https://t.me/HuseloGlobal
